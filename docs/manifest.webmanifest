@@ -1,0 +1,13 @@
+{
+  "name": "Mashallah Taj Traders",
+  "short_name": "Taj Traders",
+  "description": "وانڈا، کھل اور چوکر کا اسٹاک اور فروخت حساب",
+  "lang": "ur",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f3f7f4",
+  "theme_color": "#175c46",
+  "icons": [{"src":"app-icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
